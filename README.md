@@ -50,7 +50,7 @@ Press ⌘W in Safari and allow LastTab to control it.
 ## Troubleshooting
 
 - **⌘W beeps or does nothing:** check that LastTab can control Safari in System Settings > Privacy & Security > Automation.
-- **Reset the permission:** `tccutil reset AppleEvents local.lasttab`
+- **Reset the permission:** `tccutil reset AppleEvents com.github.mchmarny.lasttab`
 - **See errors:** `log show --last 10m --predicate 'process == "LastTab"'`
 
 ## Uninstall
